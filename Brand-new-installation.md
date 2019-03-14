@@ -1,0 +1,10 @@
+- install JAVA 8.0 +
+- install MATLAB runtime R2018b (9.5)
+- install PostgreSQL 9.5.3 (make sure username and password is postgres/qazwsx123)
+- CREATE DATABASE tend;
+- Run https://github.com/cyokin/ten-d-acd/blob/master/db/table.sql on PGAdmin
+- Run https://github.com/cyokin/ten-d-acd/blob/master/db/data.sql on PGAdmin
+- Run https://github.com/cyokin/ten-d-acd/blob/master/db/view.sql on PGAdmin
+- download latest jar file, i.e com.tend.acd.backend-0.0.6-SNAPSHOT.jar
+- Run "java -jar com.tend.acd.backend-0.0.6-SNAPSHOT.jar --spring.profiles.active=demo" under that jar folder. 
+- Start app from http://localhost:8080
