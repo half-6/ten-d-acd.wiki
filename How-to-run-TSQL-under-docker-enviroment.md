@@ -4,5 +4,5 @@ docker exec -i -t tend_postgres psql -d tend -U postgres
 2. run batch script 
   * create a update.sql with TSQL need to batch
   * run following command   
-docker cp /mnt/tend/update.sql postgres:/update.sql  
+docker cp /mnt/tend/update.sql tend_postgres:/update.sql  
 docker exec -t tend_postgres psql -U postgres -d tend -f /update.sql  
