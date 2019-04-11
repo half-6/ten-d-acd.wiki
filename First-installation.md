@@ -3,8 +3,12 @@
 - install PostgreSQL 9.5.3 (make sure username and password is postgres/qazwsx123)
 - CREATE DATABASE tend;
 - Run https://github.com/cyokin/ten-d-acd/blob/master/db/table.sql on PGAdmin
-- Run https://github.com/cyokin/ten-d-acd/blob/master/db/data.sql on PGAdmin
+- Download https://github.com/cyokin/ten-d-acd/blob/master/db/data.sql 
+- change hospital_name,hospital_chinese_name with the real hospital name in data.sql, i.e   
+INSERT INTO public.hospital(hospital_name,hospital_chinese_name) values ('hospital English name','医院中文名字');  
+- Run that data.sql on PGAdmin
 - Run https://github.com/cyokin/ten-d-acd/blob/master/db/view.sql on PGAdmin
-- download latest jar file, i.e com.tend.acd.backend-0.0.6-SNAPSHOT.jar
+- download latest jar file from https://github.com/cyokin/ten-d-acd/tree/master/bin
+- download latest Image_Recognition.jar, copy it under related main app path, i.e lib/Image_Recognition.jar
 - Run "java -jar com.tend.acd.backend-0.0.6-SNAPSHOT.jar --spring.profiles.active=demo" under that jar folder. 
 - Start app from http://localhost:8080
