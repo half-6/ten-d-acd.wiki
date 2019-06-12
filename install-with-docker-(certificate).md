@@ -1,4 +1,4 @@
-* download following files from https://github.com/cyokin/ten-d-acd/tree/master/docker
+* download following files from https://github.com/cyokin/ten-d-acd/tree/master/docker/tend
   * db.sql 
   * docker-compose.yml 
   * install-docker-ubuntu.sh
