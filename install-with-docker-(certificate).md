@@ -8,9 +8,11 @@
   * get your **hospital id** 
   * download hospital.cert and copy it into **tend/static** folder
 * modify db.sql with new hospital id, name.   
-  `INSERT INTO public.hospital(hospital_id,hospital_name,hospital_chinese_name) values ('<new hospital ID>','Renji Hospital','仁济医院');`     
+  `INSERT INTO public.hospital(hospital_id,hospital_name,hospital_chinese_name) values ('<new hospital ID>','Renji Hospital','仁济医院');`   
+* make sure 80 port are not used yet by other applications with open http://localhost/ from Chrome.  
 * run following command under **tend** folder
   * sh install-docker-ubuntu.sh //optional, skip if already installed
   * docker-compose up -d //start app, it may take 5 mins to start 
   * docker-compose logs --follow --tail 10 web //check the status of the job
   * docker-compose down  //stop app 
+* start app from http://localhost/
