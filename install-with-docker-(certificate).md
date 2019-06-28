@@ -16,6 +16,7 @@
   * docker login //enter username and password, since tend docker private image 
   * docker-compose up -d //start app, it may take 5 mins to start 
 * start app from http://localhost/
+
 ---------------  Below are reference only ------------------------------------
   * docker-compose logs --follow --tail 10 web //check the status of the job
   * docker-compose down  //stop app 
