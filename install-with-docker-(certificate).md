@@ -12,8 +12,9 @@
 * make sure 80 port are not used yet by other applications with open http://localhost/ from Chrome.  
 * run following command under **tend** folder
   * sh install-docker-ubuntu.sh //optional, skip if already installed
+  * sudo su  // login as admin
   * docker login //enter username and password, since tend docker private image 
-  * sudo docker-compose up -d //start app, it may take 5 mins to start 
-  * sudo docker-compose logs --follow --tail 10 web //check the status of the job
-  * sudo docker-compose down  //stop app 
+  * docker-compose up -d //start app, it may take 5 mins to start 
+  * docker-compose logs --follow --tail 10 web //check the status of the job
+  * docker-compose down  //stop app 
 * start app from http://localhost/
